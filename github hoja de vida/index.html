@@ -1,0 +1,535 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Curriculum Vitae | Mateo Llano Salazar - Estudiante de Ingeniería en Sistemas &amp; Técnico en Comercio Electrónico</title>
+  
+  <!-- Google Fonts: Inter & Outfit -->
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Inter:wght@300;400;500;600;700;800&family=Outfit:wght@400;500;600;700;800&family=JetBrains+Mono:wght@400;500&display=swap" rel="stylesheet">
+  
+  <!-- Font Awesome Icons -->
+  <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.1/css/all.min.css">
+  
+  <!-- html2pdf.js for Client-Side High-Definition PDF Generation -->
+  <script src="https://cdnjs.cloudflare.com/ajax/libs/html2pdf.js/0.10.1/html2pdf.bundle.min.js"></script>
+
+  <!-- Custom Styles -->
+  <link rel="stylesheet" href="stylos.css">
+</head>
+<body>
+
+  <!-- ========================================================
+       BARRA DE CONTROL SUPERIOR (TOOLBAR)
+       Permite cambiar formato, imprimir y descargar PDF
+       ======================================================== -->
+  <header class="app-toolbar no-print" id="app-toolbar">
+    <div class="toolbar-container">
+      
+      <!-- Brand & Mode Title -->
+      <div class="toolbar-brand">
+        <div class="brand-icon"><i class="fa-solid fa-file-invoice"></i></div>
+        <div>
+          <h1 class="brand-title">Mateo Llano Salazar</h1>
+          <p class="brand-subtitle">ATS Friendly &amp; Visual CV Profesional</p>
+        </div>
+      </div>
+
+      <!-- Selector de Formato -->
+      <div class="view-switcher" role="tablist" aria-label="Selector de Formato de CV">
+        <button type="button" class="btn-toggle active" id="btn-mode-ats" data-mode="ats" role="tab" aria-selected="true">
+          <i class="fa-solid fa-robot"></i>
+          <span>Formato ATS</span>
+          <span class="badge-tag">Filtros HR</span>
+        </button>
+        <button type="button" class="btn-toggle" id="btn-mode-visual" data-mode="visual" role="tab" aria-selected="false">
+          <i class="fa-solid fa-wand-magic-sparkles"></i>
+          <span>Formato Visual</span>
+          <span class="badge-tag">Entrevistas</span>
+        </button>
+      </div>
+
+      <!-- Acciones: Imprimir, Descargar PDF -->
+      <div class="toolbar-actions">
+        <button type="button" class="btn-action btn-outline" id="btn-print" title="Imprimir o guardar usando la vista previa del navegador">
+          <i class="fa-solid fa-print"></i>
+          <span>Imprimir</span>
+        </button>
+
+        <button type="button" class="btn-action btn-primary" id="btn-download-pdf" title="Descargar como archivo PDF en alta calidad">
+          <i class="fa-solid fa-file-arrow-down"></i>
+          <span>Descargar PDF</span>
+        </button>
+      </div>
+
+    </div>
+  </header>
+
+  <!-- Banner de aviso interactivo -->
+  <div class="info-banner no-print">
+    <div class="banner-content">
+      <i class="fa-solid fa-circle-info"></i>
+      <span id="banner-text"><strong>Modo ATS activo:</strong> Estructura lineal y semántica estándar optimizada para superar filtros automáticos de RRHH.</span>
+    </div>
+  </div>
+
+  <!-- ========================================================
+       CONTENEDOR PRINCIPAL DEL CURRICULUM
+       ======================================================== -->
+  <main class="resume-wrapper">
+
+    <!-- ========================================================
+         OPCIÓN 1: FORMATO ATS (Applicant Tracking System)
+         Estructura lineal, sin columnas complejas, texto puro
+         ======================================================== -->
+    <article class="resume-page cv-ats-theme" id="resume-ats" aria-label="Curriculum Vitae Formato ATS">
+      
+      <!-- ATS Header: Datos de Contacto Limpios -->
+      <header class="ats-header">
+        <h1 class="ats-name">MATEO LLANO SALAZAR</h1>
+        <p class="ats-headline">Estudiante de Ingeniería en Sistemas | Técnico en Comercio Electrónico | Atención al Cliente &amp; Operaciones</p>
+        
+        <div class="ats-contact-row">
+          <span>Manizales, Colombia</span>
+          <span class="ats-separator">•</span>
+          <span>+57 320 568 3846</span>
+          <span class="ats-separator">•</span>
+          <a href="mailto:Mateollano7676@gmail.com">Mateollano7676@gmail.com</a>
+        </div>
+        <div class="ats-contact-row ats-links">
+          <a href="https://github.com/Mateollano01" target="_blank">github.com/Mateollano01</a>
+          <span class="ats-separator">•</span>
+          <a href="https://mateollano01.github.io" target="_blank">mateollano01.github.io</a>
+        </div>
+      </header>
+
+      <hr class="ats-divider">
+
+      <!-- ATS Section: Perfil Profesional -->
+      <section class="ats-section">
+        <h2 class="ats-section-title">PERFIL PROFESIONAL</h2>
+        <p class="ats-text">
+          Estudiante de Ingeniería en Sistemas en la Universidad de Caldas y Técnico en Configuración de Servicios en Comercio Electrónico. Cuento con experiencia en servicio al cliente y manejo de caja, además de sólidos conocimientos en atención al público, gestión de pedidos online, herramientas ofimáticas y plataformas digitales. Me destaco por mi responsabilidad, rápida capacidad de aprendizaje, comunicación asertiva y orientación al cumplimiento de metas. Busco una oportunidad laboral donde pueda aportar compromiso, orden y excelente actitud de servicio en áreas de atención al cliente, ventas, caja, operaciones comerciales o apoyo administrativo y digital.
+        </p>
+      </section>
+
+      <!-- ATS Section: Formación Académica -->
+      <section class="ats-section">
+        <h2 class="ats-section-title">FORMACIÓN ACADÉMICA</h2>
+
+        <div class="ats-item">
+          <div class="ats-item-header">
+            <h3 class="ats-item-role">Ingeniería en Sistemas</h3>
+            <span class="ats-item-date">En curso</span>
+          </div>
+          <div class="ats-item-sub">
+            <span class="ats-company">Universidad de Caldas</span>
+            <span class="ats-separator">|</span>
+            <span class="ats-location">Manizales, Colombia</span>
+          </div>
+          <p class="ats-item-note">Formación universitaria enfocada en pensamiento lógico, resolución de problemas, fundamentos de programación y herramientas tecnológicas.</p>
+        </div>
+
+        <div class="ats-item">
+          <div class="ats-item-header">
+            <h3 class="ats-item-role">Técnico en Configuración de Servicios en Comercio Electrónico</h3>
+            <span class="ats-item-date">Titulado</span>
+          </div>
+          <div class="ats-item-sub">
+            <span class="ats-company">Formación Técnica</span>
+            <span class="ats-separator">|</span>
+            <span class="ats-location">Manizales, Colombia</span>
+          </div>
+          <p class="ats-item-note">Competencias en plataformas digitales, gestión de catálogos y pedidos online, atención al cliente y soporte a servicios de comercio electrónico.</p>
+        </div>
+
+        <div class="ats-item">
+          <div class="ats-item-header">
+            <h3 class="ats-item-role">Bachiller Académico</h3>
+            <span class="ats-item-date">Graduado</span>
+          </div>
+          <div class="ats-item-sub">
+            <span class="ats-company">Educación Secundaria</span>
+            <span class="ats-separator">|</span>
+            <span class="ats-location">Manizales, Colombia</span>
+          </div>
+        </div>
+      </section>
+
+      <!-- ATS Section: Habilidades y Competencias -->
+      <section class="ats-section">
+        <h2 class="ats-section-title">HABILIDADES Y COMPETENCIAS</h2>
+        <div class="ats-skills-list">
+          <p><strong>Atención al Cliente &amp; Ventas:</strong> Servicio al cliente presencial, telefónico y digital, asesoría y acompañamiento al usuario, resolución de inquietudes, comunicación asertiva y escucha activa.</p>
+          <p><strong>Operaciones &amp; Caja:</strong> Manejo de caja, registro y validación de pagos, control básico de ingresos, inventario y apoyo en labores operativas y administrativas con orden y precisión.</p>
+          <p><strong>Tecnología &amp; Comercio Electrónico:</strong> Uso ágil de herramientas ofimáticas (Word, Excel, correo electrónico), digitación, gestión de pedidos online, plataformas digitales y fundamentos de sistemas.</p>
+          <p><strong>Competencias Personales:</strong> Responsabilidad, puntualidad, aprendizaje rápido, proactividad, trabajo en equipo y orientación al cumplimiento de metas.</p>
+        </div>
+      </section>
+
+      <!-- ATS Section: Disponibilidad y Modalidad -->
+      <section class="ats-section">
+        <h2 class="ats-section-title">DISPONIBILIDAD Y DATOS ADICIONALES</h2>
+        <div class="ats-skills-list">
+          <p><strong>Disponibilidad Horaria:</strong> Inmediata, con flexibilidad para jornada completa, medio tiempo o turnos rotativos (diurnos, nocturnos o fines de semana).</p>
+          <p><strong>Áreas de Interés:</strong> Atención al cliente, ventas, caja, auxiliar operativo o administrativo, call center, comercio electrónico y apoyo tecnológico (Presencial / Remoto / Híbrido).</p>
+          <p><strong>Idiomas:</strong> Español (Nativo).</p>
+        </div>
+      </section>
+
+    </article>
+
+
+    <!-- ========================================================
+         OPCIÓN 2: FORMATO VISUAL LLAMATIVO Y PROFESIONAL
+         Diseño moderno de dos columnas, tarjetas, badges e impacto
+         ======================================================== -->
+    <article class="resume-page cv-visual-theme hidden-view" id="resume-visual" aria-label="Curriculum Vitae Formato Visual">
+      
+      <!-- CONTENEDOR EN DOS COLUMNAS -->
+      <div class="visual-layout">
+
+        <!-- ==================== COLUMNA LATERAL (SIDEBAR) ==================== -->
+        <aside class="visual-sidebar">
+          
+          <!-- Avatar / Monograma y Disponibilidad -->
+          <div class="sidebar-profile">
+            <div class="profile-avatar">
+              <span class="avatar-initials">MLS</span>
+              <span class="avatar-status" title="Disponible para contratación inmediata"></span>
+            </div>
+            <div class="badge-status-pill">
+              <span class="status-dot"></span>
+              <span>Disponibilidad Inmediata</span>
+            </div>
+          </div>
+
+          <!-- Contacto Directo -->
+          <div class="sidebar-block">
+            <h2 class="sidebar-heading"><i class="fa-solid fa-address-card"></i> Contacto</h2>
+            <ul class="sidebar-contact-list">
+              <li>
+                <div class="contact-icon"><i class="fa-solid fa-location-dot"></i></div>
+                <div>
+                  <span class="contact-label">Ubicación</span>
+                  <span class="contact-val">Manizales, Colombia</span>
+                </div>
+              </li>
+              <li>
+                <div class="contact-icon"><i class="fa-solid fa-envelope"></i></div>
+                <div>
+                  <span class="contact-label">Email</span>
+                  <a href="mailto:Mateollano7676@gmail.com" class="contact-val">Mateollano7676@gmail.com</a>
+                </div>
+              </li>
+              <li>
+                <div class="contact-icon"><i class="fa-solid fa-phone"></i></div>
+                <div>
+                  <span class="contact-label">Teléfono</span>
+                  <a href="tel:3205683846" class="contact-val">+57 320 568 3846</a>
+                </div>
+              </li>
+              <li>
+                <div class="contact-icon"><i class="fa-brands fa-github"></i></div>
+                <div>
+                  <span class="contact-label">GitHub</span>
+                  <a href="https://github.com/Mateollano01" target="_blank" class="contact-val">github.com/Mateollano01</a>
+                </div>
+              </li>
+              <li>
+                <div class="contact-icon"><i class="fa-solid fa-globe"></i></div>
+                <div>
+                  <span class="contact-label">Portafolio</span>
+                  <a href="https://mateollano01.github.io" target="_blank" class="contact-val">mateollano01.github.io</a>
+                </div>
+              </li>
+            </ul>
+          </div>
+
+          <!-- Habilidades Técnicas y Operativas -->
+          <div class="sidebar-block">
+            <h2 class="sidebar-heading"><i class="fa-solid fa-layer-group"></i> Habilidades Clave</h2>
+            
+            <div class="skill-category">
+              <span class="cat-title">Atención y Servicio</span>
+              <div class="tags-container">
+                <span class="tag-pill tag-primary">Atención al Cliente</span>
+                <span class="tag-pill tag-primary">Soporte Telefónico &amp; Digital</span>
+                <span class="tag-pill">Resolución de Inquietudes</span>
+                <span class="tag-pill">Comunicación Asertiva</span>
+                <span class="tag-pill">Trabajo en Equipo</span>
+              </div>
+            </div>
+
+            <div class="skill-category">
+              <span class="cat-title">Tecnología &amp; Comercio Digital</span>
+              <div class="tags-container">
+                <span class="tag-pill tag-primary">Fundamentos de Sistemas</span>
+                <span class="tag-pill tag-primary">Servicios E-commerce</span>
+                <span class="tag-pill">Gestión de Pedidos Online</span>
+                <span class="tag-pill">Plataformas Digitales</span>
+                <span class="tag-pill">Ofimática y Digitación</span>
+              </div>
+            </div>
+
+            <div class="skill-category">
+              <span class="cat-title">Operaciones &amp; Gestión</span>
+              <div class="tags-container">
+                <span class="tag-pill tag-accent">Manejo de Caja</span>
+                <span class="tag-pill">Registro de Pagos</span>
+                <span class="tag-pill">Control de Ingresos</span>
+                <span class="tag-pill">Apoyo Administrativo</span>
+              </div>
+            </div>
+          </div>
+
+          <!-- Idiomas -->
+          <div class="sidebar-block">
+            <h2 class="sidebar-heading"><i class="fa-solid fa-language"></i> Idiomas</h2>
+            <div class="language-bars">
+              <div class="lang-item">
+                <div class="lang-header">
+                  <span class="lang-name">Español</span>
+                  <span class="lang-level">Nativo</span>
+                </div>
+                <div class="progress-bar"><div class="progress-fill" style="width: 100%"></div></div>
+              </div>
+            </div>
+          </div>
+
+          <!-- Educación -->
+          <div class="sidebar-block">
+            <h2 class="sidebar-heading"><i class="fa-solid fa-graduation-cap"></i> Formación</h2>
+            <div class="education-card" style="margin-bottom: 0.65rem;">
+              <h3 class="edu-degree">Ingeniería en Sistemas</h3>
+              <p class="edu-institution">Universidad de Caldas</p>
+              <span class="edu-year"><i class="fa-solid fa-spinner"></i> En curso</span>
+            </div>
+            <div class="education-card" style="margin-bottom: 0.65rem;">
+              <h3 class="edu-degree">Técnico en Configuración de Servicios en Comercio Electrónico</h3>
+              <p class="edu-institution">Formación Técnica</p>
+              <span class="edu-year"><i class="fa-solid fa-certificate"></i> Titulado</span>
+            </div>
+            <div class="education-card">
+              <h3 class="edu-degree">Bachiller Académico</h3>
+              <p class="edu-institution">Educación Secundaria</p>
+              <span class="edu-year"><i class="fa-solid fa-award"></i> Graduado</span>
+            </div>
+          </div>
+
+        </aside>
+
+        <!-- ==================== COLUMNA PRINCIPAL (MAIN CONTENT) ==================== -->
+        <div class="visual-main">
+          
+          <!-- Encabezado de Alto Impacto -->
+          <header class="visual-header">
+            <div class="visual-header-content">
+              <span class="eyebrow-role">INGENIERÍA EN SISTEMAS • COMERCIO ELECTRÓNICO • ATENCIÓN AL CLIENTE</span>
+              <h1 class="visual-name">Mateo Llano Salazar</h1>
+              <p class="visual-tagline">
+                Estudiante de Ingeniería en Sistemas (U. de Caldas) • Técnico en Comercio Electrónico • Servicio al Cliente y Operaciones
+              </p>
+            </div>
+          </header>
+
+          <!-- Perfil / Resumen Ejecutivo -->
+          <section class="visual-section">
+            <div class="section-title-wrap">
+              <div class="section-icon"><i class="fa-solid fa-user-tie"></i></div>
+              <h2 class="visual-section-title">Perfil Profesional</h2>
+            </div>
+            <p class="visual-summary">
+              Estudiante de Ingeniería en Sistemas en la Universidad de Caldas y Técnico en Configuración de Servicios en Comercio Electrónico. Cuento con experiencia en servicio al cliente y manejo de caja, además de sólidos conocimientos en atención al público, gestión de pedidos online, herramientas ofimáticas y plataformas digitales. Me destaco por mi responsabilidad, rápida capacidad de aprendizaje, comunicación asertiva y orientación al cumplimiento de metas. Busco una oportunidad laboral donde pueda aportar compromiso, orden y excelente actitud de servicio en áreas de atención al cliente, ventas, caja, operaciones comerciales o apoyo administrativo y digital.
+            </p>
+
+            <!-- Highlights Métricas -->
+            <div class="stats-grid">
+              <div class="stat-card">
+                <span class="stat-number">100%</span>
+                <span class="stat-label">Compromiso</span>
+              </div>
+              <div class="stat-card">
+                <span class="stat-number">Flexible</span>
+                <span class="stat-label">Horarios / Turnos</span>
+              </div>
+              <div class="stat-card">
+                <span class="stat-number">U. Caldas</span>
+                <span class="stat-label">Ing. en Sistemas</span>
+              </div>
+              <div class="stat-card">
+                <span class="stat-number">Ágil</span>
+                <span class="stat-label">Aprendizaje</span>
+              </div>
+            </div>
+          </section>
+
+          <!-- Formación Académica Destacada -->
+          <section class="visual-section">
+            <div class="section-title-wrap">
+              <div class="section-icon"><i class="fa-solid fa-graduation-cap"></i></div>
+              <h2 class="visual-section-title">Formación Académica</h2>
+            </div>
+
+            <div class="timeline-container">
+              <div class="timeline-item">
+                <div class="timeline-marker"></div>
+                <div class="timeline-card">
+                  <div class="timeline-header">
+                    <div>
+                      <h3 class="role-title">Ingeniería en Sistemas</h3>
+                      <span class="company-name"><i class="fa-solid fa-building-columns"></i> Universidad de Caldas — Manizales</span>
+                    </div>
+                    <div class="date-badge">
+                      <i class="fa-regular fa-clock"></i> En curso
+                    </div>
+                  </div>
+                  <ul class="achievements-list">
+                    <li>Formación universitaria orientada al pensamiento lógico, análisis y resolución estructurada de problemas.</li>
+                    <li>Desarrollo continuo de bases tecnológicas, manejo ágil de sistemas y adaptación a nuevas herramientas digitales.</li>
+                  </ul>
+                </div>
+              </div>
+
+              <div class="timeline-item">
+                <div class="timeline-marker"></div>
+                <div class="timeline-card">
+                  <div class="timeline-header">
+                    <div>
+                      <h3 class="role-title">Técnico en Configuración de Servicios en Comercio Electrónico</h3>
+                      <span class="company-name"><i class="fa-solid fa-award"></i> Formación Técnica Profesional</span>
+                    </div>
+                    <div class="date-badge">
+                      <i class="fa-regular fa-calendar-check"></i> Titulado
+                    </div>
+                  </div>
+                  <ul class="achievements-list">
+                    <li>Capacitación integral en estructuración y configuración de canales de comercio digital y atención en línea.</li>
+                    <li>Competencias aplicadas en gestión de pedidos en plataformas web, seguimiento de clientes y soporte de servicios.</li>
+                  </ul>
+                </div>
+              </div>
+
+              <div class="timeline-item">
+                <div class="timeline-marker"></div>
+                <div class="timeline-card">
+                  <div class="timeline-header">
+                    <div>
+                      <h3 class="role-title">Bachiller Académico</h3>
+                      <span class="company-name"><i class="fa-solid fa-school"></i> Educación Secundaria Regular</span>
+                    </div>
+                    <div class="date-badge">
+                      <i class="fa-regular fa-calendar-check"></i> Graduado
+                    </div>
+                  </div>
+                  <ul class="achievements-list">
+                    <li>Bases sólidas en comunicación asertiva, responsabilidad y competencias para el aprendizaje continuo.</li>
+                  </ul>
+                </div>
+              </div>
+            </div>
+          </section>
+
+          <!-- Competencias y Áreas de Enfoque -->
+          <section class="visual-section">
+            <div class="section-title-wrap">
+              <div class="section-icon"><i class="fa-solid fa-cubes"></i></div>
+              <h2 class="visual-section-title">Competencias y Áreas de Desempeño</h2>
+            </div>
+
+            <div class="projects-grid">
+              
+              <div class="project-box">
+                <div class="project-top">
+                  <h3 class="project-title"><i class="fa-solid fa-headset" style="color: var(--vis-primary); margin-right: 6px;"></i>Atención al Cliente &amp; Ventas</h3>
+                </div>
+                <p class="project-text">
+                  Experiencia en trato directo con el público y soporte telefónico o digital con calidez, agilidad, escucha activa y solución oportuna de inquietudes.
+                </p>
+                <div class="project-techs">
+                  <span>Servicio al Cliente</span>
+                  <span>Call Center</span>
+                  <span>Ventas</span>
+                </div>
+              </div>
+
+              <div class="project-box">
+                <div class="project-top">
+                  <h3 class="project-title"><i class="fa-solid fa-cash-register" style="color: var(--vis-primary); margin-right: 6px;"></i>Manejo de Caja &amp; Operaciones</h3>
+                </div>
+                <p class="project-text">
+                  Experiencia en registro y validación de pagos, arqueo y control básico de ingresos, apoyo en inventarios y labores operativas con orden y honestidad.
+                </p>
+                <div class="project-techs">
+                  <span>Manejo de Caja</span>
+                  <span>Registro de Pagos</span>
+                  <span>Control</span>
+                </div>
+              </div>
+
+              <div class="project-box">
+                <div class="project-top">
+                  <h3 class="project-title"><i class="fa-solid fa-cart-shopping" style="color: var(--vis-primary); margin-right: 6px;"></i>Comercio Electrónico &amp; Digital</h3>
+                </div>
+                <p class="project-text">
+                  Configuración de servicios en e-commerce, gestión y seguimiento de pedidos online, administración de catálogos y manejo de plataformas digitales.
+                </p>
+                <div class="project-techs">
+                  <span>Pedidos Online</span>
+                  <span>E-Commerce</span>
+                  <span>Plataformas</span>
+                </div>
+              </div>
+
+              <div class="project-box">
+                <div class="project-top">
+                  <h3 class="project-title"><i class="fa-solid fa-laptop-code" style="color: var(--vis-primary); margin-right: 6px;"></i>Apoyo Tecnológico &amp; Ofimática</h3>
+                </div>
+                <p class="project-text">
+                  Facilidad para aprender software nuevo, digitación ágil, manejo de Word, Excel y correo, y enfoque analítico como estudiante de Ingeniería en Sistemas.
+                </p>
+                <div class="project-techs">
+                  <span>Word &amp; Excel</span>
+                  <span>Digitación</span>
+                  <span>Sistemas</span>
+                </div>
+              </div>
+
+            </div>
+          </section>
+
+          <!-- Disponibilidad Laboral -->
+          <section class="visual-section">
+            <div class="section-title-wrap">
+              <div class="section-icon"><i class="fa-solid fa-clock"></i></div>
+              <h2 class="visual-section-title">Disponibilidad Laboral</h2>
+            </div>
+            <div class="project-box" style="background: #f0fdf4; border-color: #bbf7d0;">
+              <p class="project-text" style="color: #166534; font-size: 0.85rem;">
+                <strong><i class="fa-solid fa-circle-check" style="color: #16a34a; margin-right: 6px;"></i>Disponibilidad Inmediata:</strong> 
+                Abierto a cualquier oportunidad laboral en modalidad presencial, híbrida o remota (tiempo completo, medio tiempo o turnos rotativos diurnos, nocturnos o fines de semana), con total compromiso y rápida adaptación.
+              </p>
+            </div>
+          </section>
+
+        </div>
+      </div>
+
+    </article>
+
+  </main>
+
+  <!-- ========================================================
+       NOTIFICACIÓN FLOTANTE (TOAST)
+       ======================================================== -->
+  <div class="toast-notification" id="toast-msg" role="status" aria-live="polite">
+    <i class="fa-solid fa-circle-check"></i>
+    <span id="toast-text">Acción completada con éxito</span>
+  </div>
+
+  <!-- Scripts -->
+  <script src="funcion.js"></script>
+</body>
+</html>
